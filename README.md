@@ -25,7 +25,7 @@ Este proyecto analiza **más de 109.000 eventos de actividad de 87 usuarios** a 
 
 ## De la descripción a la recomendación
 
-Este proyecto no se queda en "qué pasó", sino que traduce los patrones detectados en implicaciones prácticas:
+Este proyecto traduce los patrones detectados en implicaciones prácticas:
 
 - El perfil nocturno sugiere ajustar el horario de envío de recordatorios de entrega.
 - El aumento x7 de actividad antes de una entrega sugiere reforzar la comunicación 2-3 días antes, no el mismo día, para repartir mejor la carga de trabajo.
