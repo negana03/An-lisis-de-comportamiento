@@ -75,4 +75,4 @@ rmarkdown::render("Proyecto2026.Rmd", output_format = "bookdown::pdf_document2")
 
 ## Equipo
 
-Proyecto desarrollado en grupo dentro del (Grado en Ciencia de Datos, Universitat de València). Este repositorio recoge mi contribución individual al pipeline de análisis y a la validación estadística del clustering.
+Proyecto desarrollado en grupo dentro del Grado en Ciencia de Datos, Universitat de València. Este repositorio recoge mi contribución individual al pipeline de análisis y a la validación estadística del clustering.
